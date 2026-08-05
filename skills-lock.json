@@ -5,7 +5,7 @@
       "source": "firebase/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/extension-to-functions-codebase/SKILL.md",
-      "computedHash": "d6c823901f9730ac31c42531e99ce7e625c19f87bf0d2f8fce36c2d3c7276ab5"
+      "computedHash": "8775c412284da4acb7cb34a0cb9a5b8bbf2f36a6e6d677f91b7ed4deae5c6d3c"
     },
     "firebase-ai-logic-basics": {
       "source": "firebase/agent-skills",
